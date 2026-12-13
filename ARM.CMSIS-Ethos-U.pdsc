@@ -44,6 +44,7 @@
         #define ETHOSU_ARCH u55
       </Pre_Include_Global_h>
       <files>
+        <file category="doc"    name="documentation/html/index.html"/>
         <file category="header" name="source/src/ethosu_config_u55.h"/>
         <file category="sourceC" name="source/src/ethosu_backend_u55.c"/>
         <file category="sourceC" name="source/src/ethosu_driver.c"/>
@@ -68,6 +69,7 @@
         #define ETHOSU_ARCH u65
       </Pre_Include_Global_h>
       <files>
+        <file category="doc"    name="documentation/html/index.html"/>
         <file category="header" name="source/src/ethosu_config_u65.h"/>
         <file category="sourceC" name="source/src/ethosu_backend_u65.c"/>
         <file category="sourceC" name="source/src/ethosu_driver.c"/>
@@ -92,6 +94,7 @@
         #define ETHOSU_ARCH u85
       </Pre_Include_Global_h>
       <files>
+        <file category="doc"    name="documentation/html/index.html"/>
         <file category="header" name="source/src/ethosu_config_u85.h"/>
         <file category="sourceC" name="source/src/ethosu_backend_u85.c"/>
         <file category="sourceC" name="source/src/ethosu_driver.c"/>
@@ -115,6 +118,7 @@
         #define ETHOSU_MULTI_VARIANT
       </Pre_Include_Global_h>
       <files>
+        <file category="doc"    name="documentation/html/index.html"/>
         <file category="header" name="source/src/ethosu_config_u55.h"/>
         <file category="header" name="source/src/ethosu_config_u65.h"/>
         <file category="header" name="source/src/ethosu_config_u85.h"/>
